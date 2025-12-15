@@ -5,12 +5,6 @@
       "description": "A placeholder image for a college campus.",
       "imageUrl": "https://images.unsplash.com/photo-1562774053-701939374585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2xsZWdlJTIwY2FtcHVzfGVufDB8fHx8MTc2NTc5MDAyOXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "college campus"
-    },
-    {
-      "id": "profile-picture",
-      "description": "A professional portrait of Karthikraj K.",
-      "imageUrl": "https://storage.googleapis.com/aif-stg-build-service-input-producer-US/v1/projects/studio-api-project-123/locations/us-central1/instances/1979027818302194639/image.jpg",
-      "imageHint": "profile portrait"
     }
   ]
 }
