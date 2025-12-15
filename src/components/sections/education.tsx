@@ -8,7 +8,7 @@ const educationData = [
     icon: <School className="w-8 h-8" />,
     title: 'Schooling',
     institution: 'Holy Cross Matriculation Higher Secondary School, Salem',
-    details: ['XII (HSC): 88.3%', 'X (SSLC): 93.2%'],
+    details: ['X (SSLC): 93.2%', 'XII (HSC): 88.3%'],
   },
   {
     icon: <GraduationCap className="w-8 h-8" />,
