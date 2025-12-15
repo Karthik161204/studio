@@ -35,12 +35,12 @@ const Hero = () => {
                 <p>Passionate about building scalable applications that solve real-world problems. Experienced in transforming complex ideas into clean, user-focused digital solutions.</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
-                <Button size="lg" asChild>
+                <Button size="lg" asChild className="rounded-full">
                   <a href="#projects">
                     View Projects <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
-                <Button size="lg" variant="secondary" asChild>
+                <Button size="lg" variant="secondary" asChild className="rounded-full">
                   <a href="/resume.pdf" download>
                     <Download className="mr-2 h-4 w-4" />
                     Download Resume
