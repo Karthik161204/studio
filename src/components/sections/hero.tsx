@@ -34,9 +34,6 @@ const Hero = () => {
                 <p>Turning ideas into scalable, real-world software solutions.</p>
                 <p>Passionate about building scalable applications that solve real-world problems. Experienced in transforming complex ideas into clean, user-focused digital solutions.</p>
               </div>
-              <p className="text-sm md:text-base text-foreground/60">
-                Full-Stack Development • Problem Solving • System Design • AI-Driven Applications
-              </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
                 <Button size="lg" asChild>
                   <a href="#projects">
