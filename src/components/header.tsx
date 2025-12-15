@@ -16,7 +16,7 @@ const Header = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = navLinks.map(link => document.querySelector(link.href));
+      const sections = navLinks.map(link => document.querySelector(link.href) as HTMLElement);
       const scrollPosition = window.scrollY + window.innerHeight / 2;
 
       for (const section of sections) {
@@ -24,20 +24,23 @@ const Header = () => {
           const sectionTop = section.offsetTop;
           const sectionHeight = section.offsetHeight;
           if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-            setActiveLink(`#${section.id}`);
+            const newActiveLink = `#${section.id}`;
+            if (newActiveLink !== activeLink) {
+              setActiveLink(newActiveLink);
+            }
             break;
           }
         }
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll(); // Initial check
 
     return () => {
       window.removeEventListener('scroll', handleScroll);
     };
-  }, []);
+  }, [activeLink]);
 
   return (
     <header className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50">
@@ -48,7 +51,7 @@ const Header = () => {
               key={link.href}
               href={link.href} 
               className={`relative px-4 py-2 font-medium text-muted-foreground transition-colors duration-300 rounded-full
-                ${activeLink === link.href ? 'bg-primary/80 text-primary-foreground' : 'hover:text-foreground'}`
+                ${activeLink === link.href ? 'bg-primary text-primary-foreground' : 'hover:text-foreground'}`
               }
               aria-label={link.label}
             >
