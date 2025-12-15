@@ -1,7 +1,7 @@
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 
-const technicalSkills = ['Java', 'Python', 'C', 'Android', 'Kotlin', 'Firebase', 'Node.js', 'OpenCV', 'TensorFlow', 'Flask'];
+const technicalSkills = ['Java', 'Python', 'C'];
 const professionalSkills = ['Communication', 'Teamwork', 'Problem Solving', 'Adaptability', 'Leadership'];
 
 const SkillsBadges = () => {
