@@ -1,8 +1,9 @@
+
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Code, Users } from 'lucide-react';
 
-const technicalSkills = ['Java', 'Python', 'C'];
+const technicalSkills = ['Java', 'Python', 'C', 'Android App Development'];
 const professionalSkills = ['Communication', 'Teamwork', 'Problem Solving', 'Adaptability', 'Leadership'];
 
 const SkillsBadges = () => {
