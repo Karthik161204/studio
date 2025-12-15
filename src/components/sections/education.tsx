@@ -14,7 +14,7 @@ const educationData = [
     icon: <GraduationCap className="w-8 h-8" />,
     title: 'Higher Education',
     institution: 'SRM Easwari Engineering College, Chennai',
-    details: ['B.E. in Computer Science and Engineering', 'CGPA : 8.4 / 10'],
+    details: ['B.E. in Computer Science and Engineering', 'CGPA : 8.4 / 10 (Current)'],
   },
 ];
 
