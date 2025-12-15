@@ -25,7 +25,7 @@ const Hero = () => {
             </div>
             <div className="md:col-span-2 text-center md:text-left space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter font-headline">
-                Jeba Joshua A
+                Karthikraj K
               </h1>
               <p className="text-xl md:text-2xl text-accent">
                 Computer Science Engineering Student
