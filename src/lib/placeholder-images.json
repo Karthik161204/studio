@@ -9,7 +9,7 @@
     {
       "id": "profile-picture",
       "description": "A professional portrait of Karthikraj K.",
-      "imageUrl": "https://images.unsplash.com/photo-1615109398623-88346a601842?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://storage.googleapis.com/aif-stg-build-service-input-producer-US/v1/projects/studio-api-project-123/locations/us-central1/instances/1979027818302194639/image.jpg",
       "imageHint": "profile portrait"
     }
   ]
