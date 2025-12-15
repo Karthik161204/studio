@@ -26,9 +26,9 @@ const SkillsShowcase = () => {
         <h2 className="text-3xl md:text-4xl font-bold font-headline">What I Do</h2>
         <p className="text-muted-foreground md:text-lg">My core areas of expertise.</p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {skills.map((skill, index) => (
-          <Card key={skill.title} className={`text-center transition-transform transform hover:-translate-y-2 duration-300 shadow-md hover:shadow-xl ${index === 0 ? 'md:col-span-2 lg:col-span-1' : ''}`}>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        {skills.map((skill) => (
+          <Card key={skill.title} className="text-center transition-transform transform hover:-translate-y-2 duration-300 shadow-md hover:shadow-xl">
             <CardHeader className="items-center">
               <div className="p-4 rounded-full bg-accent mb-4">
                 {skill.icon}
