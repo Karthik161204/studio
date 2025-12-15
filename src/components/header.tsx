@@ -1,4 +1,6 @@
-import React from 'react';
+"use client";
+
+import React, { useState, useEffect } from 'react';
 
 const navLinks = [
     { href: '#home', label: 'Home' },
@@ -10,15 +12,44 @@ const navLinks = [
 ];
 
 const Header = () => {
+  const [activeLink, setActiveLink] = useState('#home');
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const sections = navLinks.map(link => document.querySelector(link.href));
+      const scrollPosition = window.scrollY + window.innerHeight / 2;
+
+      for (const section of sections) {
+        if (section) {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+            setActiveLink(`#${section.id}`);
+            break;
+          }
+        }
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    handleScroll(); // Initial check
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+
   return (
     <header className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50">
-      <div className="flex h-14 items-center justify-center rounded-full border border-border/40 bg-background/80 px-8 backdrop-blur-sm shadow-lg">
-        <nav className="flex items-center gap-6 text-sm">
+      <div className="flex h-14 items-center justify-center rounded-full border border-border/40 bg-background/80 px-4 backdrop-blur-sm shadow-lg">
+        <nav className="flex items-center gap-2 text-sm">
           {navLinks.map((link) => (
             <a 
               key={link.href}
               href={link.href} 
-              className="font-medium text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className={`relative px-4 py-2 font-medium text-muted-foreground transition-colors duration-300 rounded-full
+                ${activeLink === link.href ? 'bg-primary/80 text-primary-foreground' : 'hover:text-foreground'}`
+              }
               aria-label={link.label}
             >
               {link.label}
