@@ -6,8 +6,8 @@ const navLinks = [
     { href: '#home', label: 'Home' },
     { href: '#about', label: 'About' },
     { href: '#skills-showcase', label: 'Skills' },
-    { href: '#projects', label: 'Projects' },
     { href: '#education', label: 'Education' },
+    { href: '#projects', label: 'Projects' },
     { href: '#achievements', label: 'Achievements' },
 ];
 
