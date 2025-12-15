@@ -40,12 +40,6 @@ const Hero = () => {
                     View Projects <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
-                <Button size="lg" variant="secondary" asChild className="rounded-full">
-                  <a href="/resume.pdf" download>
-                    <Download className="mr-2 h-4 w-4" />
-                    Download Resume
-                  </a>
-                </Button>
               </div>
             </div>
           </div>
