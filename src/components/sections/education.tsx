@@ -24,7 +24,7 @@ const Education = () => {
         <h2 className="text-3xl md:text-4xl font-bold font-headline">Education</h2>
         <p className="text-muted-foreground md:text-lg">My academic journey.</p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
         <Card className="flex flex-col shadow-md hover:shadow-lg transition-shadow duration-300">
           <CardHeader>
             <div className="flex items-center gap-4">

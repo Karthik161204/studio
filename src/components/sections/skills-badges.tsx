@@ -14,7 +14,7 @@ const SkillsBadges = () => {
       <div className="max-w-4xl mx-auto">
         <Card className="shadow-md hover:shadow-lg transition-shadow duration-300">
           <CardContent className="p-6 md:p-8">
-            <div className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-xl font-semibold mb-4 text-primary">Technical Skills</h3>
                 <div className="flex flex-wrap gap-3">

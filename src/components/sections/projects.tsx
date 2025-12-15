@@ -25,9 +25,9 @@ const Projects = () => {
         <h2 className="text-3xl md:text-4xl font-bold font-headline">Project Portfolio</h2>
         <p className="text-muted-foreground md:text-lg">A selection of my work.</p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
-        {projects.map((project) => (
-          <Card key={project.title} className="flex flex-col transition-shadow duration-300 shadow-md hover:shadow-xl">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+        {projects.map((project, index) => (
+          <Card key={project.title} className={`flex flex-col transition-shadow duration-300 shadow-md hover:shadow-xl ${index === 0 ? 'lg:col-span-2' : ''}`}>
             <CardHeader>
               <CardTitle>{project.title}</CardTitle>
             </CardHeader>
