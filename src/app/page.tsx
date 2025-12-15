@@ -13,8 +13,8 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-grow">
-        <div className="container mx-auto px-4 py-16 md:py-24 space-y-24 md:space-y-32">
-          <Hero />
+        <Hero />
+        <div className="container mx-auto px-4 pb-16 md:pb-24 space-y-24 md:space-y-32">
           <About />
           <SkillsShowcase />
           <Education />
