@@ -2,12 +2,14 @@ import { Palette } from 'lucide-react';
 
 const Header = () => {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-        <a href="#home" className="flex items-center gap-2 transition-opacity hover:opacity-80">
-          <Palette className="h-6 w-6 text-primary-foreground fill-primary" />
-          <span className="font-bold text-lg">Karthik's Canvas</span>
-        </a>
+    <header className="fixed top-4 left-1/2 -translate-x-1/2 z-50">
+      <div className="flex h-14 items-center justify-center rounded-full border border-border/40 bg-background/80 px-6 backdrop-blur-sm shadow-lg">
+        <nav className="flex items-center gap-6 text-sm">
+          <a href="#home" className="flex items-center gap-2 transition-opacity hover:opacity-80">
+            <Palette className="h-6 w-6 text-primary-foreground fill-primary" />
+            <span className="font-bold text-base">Karthik's Canvas</span>
+          </a>
+        </nav>
       </div>
     </header>
   );
