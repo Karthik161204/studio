@@ -6,7 +6,7 @@ const Footer = () => {
     <footer className="border-t">
       <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 h-24 px-4">
         <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Karthikraj S. All rights reserved.
+          © {new Date().getFullYear()} Karthikraj K. All rights reserved.
         </p>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon" asChild>
