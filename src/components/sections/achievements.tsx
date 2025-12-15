@@ -13,6 +13,7 @@ const achievements = [
     items: [
       'Privacy and Security in Online Social Media – Cisco Networking Academy',
       'Core Java Programming Revisited - Infosys Springboard',
+      'MongoDB Basics',
     ],
   },
 ];
