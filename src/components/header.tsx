@@ -51,7 +51,7 @@ const Header = () => {
               key={link.href}
               href={link.href} 
               className={`relative px-4 py-2 font-medium text-muted-foreground transition-colors duration-300 rounded-full
-                ${activeLink === link.href ? 'bg-primary text-primary-foreground' : 'hover:text-foreground'}`
+                ${activeLink === link.href ? 'bg-accent text-accent-foreground' : 'hover:text-foreground'}`
               }
               aria-label={link.label}
             >
