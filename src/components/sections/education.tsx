@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { GraduationCap, School } from 'lucide-react';
@@ -24,8 +25,8 @@ const Education = () => {
         <h2 className="text-3xl md:text-4xl font-bold font-headline">Education</h2>
         <p className="text-muted-foreground md:text-lg">My academic journey.</p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
-        <Card className="flex flex-col shadow-md hover:shadow-lg transition-shadow duration-300">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 max-w-6xl mx-auto items-stretch">
+        <Card className="lg:col-span-2 flex flex-col shadow-md hover:shadow-lg transition-shadow duration-300">
           <CardHeader>
             <div className="flex items-center gap-4">
               <div className="p-3 bg-primary/20 rounded-full">{educationData[0].icon}</div>
@@ -44,7 +45,7 @@ const Education = () => {
           </CardContent>
         </Card>
 
-        <Card className="flex flex-col overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-300">
+        <Card className="lg:col-span-3 flex flex-col overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-300">
           <CardHeader>
             <div className="flex items-center gap-4">
               <div className="p-3 bg-primary/20 rounded-full">{educationData[1].icon}</div>
@@ -57,7 +58,7 @@ const Education = () => {
           <CardContent className="flex-grow flex flex-col justify-between">
             <div>
               {educationData[1].details.map((detail) => (
-                <p key={detail} className="mb-2">{detail}</p>
+                <p key={detail} className="mb-2 text-lg">{detail}</p>
               ))}
             </div>
           </CardContent>
