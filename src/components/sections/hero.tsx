@@ -10,7 +10,7 @@ const Hero = () => {
           <div className="grid md:grid-cols-3 items-center gap-8 text-center md:text-left">
             <div className="flex justify-center md:justify-start">
               <Image
-                src="https://storage.googleapis.com/aif-stg-build-service-input-producer-US/v1/projects/studio-api-project-123/locations/us-central1/instances/1979027818302194639/image.jpg"
+                src="https://image2url.com/images/1766128494723-d1acc3d3-0cd8-4b0e-8588-f843321231f4.jpg"
                 alt="A professional portrait of Karthikraj K."
                 width={240}
                 height={240}
