@@ -1,6 +1,8 @@
+
 "use client";
 
 import React, { useState, useEffect } from 'react';
+import GitHubAuth from './github-auth';
 
 const navLinks = [
     { href: '#home', label: 'Home' },
@@ -43,7 +45,7 @@ const Header = () => {
   }, [activeLink]);
 
   return (
-    <header className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50">
+    <header className="fixed top-4 right-4 z-50">
       <div className="flex h-14 items-center justify-center rounded-full border border-border/40 bg-background/80 px-4 backdrop-blur-sm shadow-lg">
         <nav className="flex items-center gap-2 text-sm">
           {navLinks.map((link) => (
@@ -59,9 +61,13 @@ const Header = () => {
             </a>
           ))}
         </nav>
+        <div className="ml-4">
+            <GitHubAuth />
+        </div>
       </div>
     </header>
   );
 };
 
 export default Header;
+
