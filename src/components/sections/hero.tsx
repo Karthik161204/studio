@@ -9,12 +9,14 @@ const Hero = () => {
         <div className="rounded-xl border border-border/20 bg-background/40 p-8 md:p-12 backdrop-blur-sm shadow-lg">
           <div className="grid md:grid-cols-3 items-center gap-8 text-center md:text-left">
             <div className="flex justify-center md:justify-start">
-              <div 
-                className="rounded-full w-60 h-60 bg-muted flex items-center justify-center border-4 border-primary/50 shadow-lg"
-                data-ai-hint="profile picture placeholder"
-              >
-                {/* Placeholder for image */}
-              </div>
+              <Image
+                src="https://storage.googleapis.com/aif-stg-build-service-input-producer-US/v1/projects/studio-api-project-123/locations/us-central1/instances/1979027818302194639/image.jpg"
+                alt="A professional portrait of Karthikraj K."
+                width={240}
+                height={240}
+                className="rounded-full aspect-square object-cover border-4 border-primary/50 shadow-lg"
+                data-ai-hint="profile portrait"
+              />
             </div>
             <div className="md:col-span-2 space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter font-headline">
