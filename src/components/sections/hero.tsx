@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ExternalLink, Download } from 'lucide-react';
@@ -35,7 +36,7 @@ const Hero = () => {
                     View Projects <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
-                <Button size="lg" asChild variant="outline" className="rounded-full">
+                <Button size="lg" asChild className="rounded-full">
                   <a href="#">
                     Resume <Download className="ml-2 h-4 w-4" />
                   </a>
