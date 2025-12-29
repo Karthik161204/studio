@@ -37,7 +37,7 @@ const Hero = () => {
                   </a>
                 </Button>
                 <Button size="lg" asChild className="rounded-full">
-                  <a href="#">
+                  <a href="https://drive.google.com/file/d/1NOmQ3dXecfzViQsNm0C048E5neGCcS_W/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
                     Resume <Download className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
